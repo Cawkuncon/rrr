@@ -3,7 +3,8 @@ package main
 import "fmt"
 
 func Drop() int {
-	return (1 / (1 - 5))
+	fmt.Println(10)
+	return (1 / (1 - 10)) //DDDDDDDDSSSSSSS
 }
 func main() {
 	x := Drop()
